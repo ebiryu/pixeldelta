@@ -7,6 +7,6 @@
 # nothing about the change under review.
 
 [toolchain]
-channel = "1.99.1"
+channel = "1.100.1"
 profile = "minimal"
 components = ["clippy", "rustfmt"]
